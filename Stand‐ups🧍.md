@@ -2,29 +2,20 @@
 
 ## 8 januari 2024
 
-* Wat heb je gister gedaan?
-
-**Stefan:**  
-
-**Demi:**  
-
-**Tristan:**
-
 * Wat ga je de komende dagen/vandaag doen?
 
-DoD afmaken. 
+DoD overzicht maken. Project opzetten, code base inrichten en aanvullen. Project installeren. Teamcanvas bekijken. 
 
-**Stefan:**  
+**Stefan:**  Begonnen met code base inrichten. vergrootknop met keyevent maken, contactpersoon mail-to link koppelen. Juiste iconen aan knoppen toevoegen.
 
-**Demi:** 
+**Demi:** Filter opnieuw bouwen. lokale base opzetten.
 
-**Tristan:** 
+**Tristan:** Repo aangemaakt, code base overgezet. Integreren van Directus. Kijken of het lukt met data doorsturen. Verder met het upload formulier.
 
 * Welke obstakels zijn er bij je huidige taken?
 
+**Stefan:** Codebase error.
 
-**Stefan:** 
+**Demi:** Filteren over componenten heen. 
 
-**Demi:**  
-
-**Tristan:**
+**Tristan:** Uploadformulier

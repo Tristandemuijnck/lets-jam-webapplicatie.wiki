@@ -2,6 +2,8 @@
 
 ## 8 januari 2024
 
+Omdat het de eerste dag na de vakantie is, hebben we vandaag de "Wat heb je gister gedaan" niet toegevoegd.
+
 * Wat ga je de komende dagen/vandaag doen?
 
 DoD overzicht maken. Project opzetten, code base inrichten en aanvullen. Project installeren. Teamcanvas bekijken. 

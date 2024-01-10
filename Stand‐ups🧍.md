@@ -37,7 +37,7 @@ DoD overzicht maken. Project opzetten, code base inrichten en aanvullen. Project
 
 **Stefan:**  Nette readme schrijven, overige taken afronden. Sneltoets overzicht maken voor de gebruiker. 
 
-**Demi:** Demi gaat nu verder met 
+**Demi:** Demi gaat nu verder met het orderen van de tags, en het maken van de functionaliteit van de filter.
 
 **Tristan:** Tristan is nu bezig met tekst en de bestanden in combinatie aan het uploaden. Login wordt misschien verwijderd.
 

@@ -45,7 +45,7 @@ DoD overzicht maken. Project opzetten, code base inrichten en aanvullen. Project
 
 **Stefan:** onderzoeken welke sneltoetsen browser standaard zijn.  Bug met de margin op de header verwijderd.
 
-**Demi:** Niet te lang blijven hangen op hetzelfde probleem.
+**Demi:** Niet te lang blijven hangen op hetzelfde probleem. Bug gevonden? Even checken of het persoonlijk is of een algemeen probleem. Maar het filtermenu kan pas geopend worden nadat de pagina handmatig is herladen.
 
 **Tristan:** Er zit een bug in de tags, wanneer de tags te lang zijn komen ze buiten de werkvorm te staan. Dit zou een bug kunnen zijn.
 

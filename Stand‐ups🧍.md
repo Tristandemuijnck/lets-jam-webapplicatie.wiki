@@ -21,3 +21,31 @@ DoD overzicht maken. Project opzetten, code base inrichten en aanvullen. Project
 **Demi:** Filteren over componenten heen. 
 
 **Tristan:** Uploadformulier
+
+## 10 januari 2024
+
+* Wat heb je gister gedaan?
+
+**Stefan:**  
+
+**Demi:** 
+
+**Tristan:** 
+
+* Wat ga je de komende dagen/vandaag doen?
+
+
+**Stefan:**  
+
+**Demi:** 
+
+**Tristan:** 
+
+* Welke obstakels zijn er bij je huidige taken?
+
+**Stefan:** 
+
+**Demi:**  
+
+**Tristan:** 
+

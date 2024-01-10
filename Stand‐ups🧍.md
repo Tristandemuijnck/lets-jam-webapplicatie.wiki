@@ -20,32 +20,35 @@ DoD overzicht maken. Project opzetten, code base inrichten en aanvullen. Project
 
 **Demi:** Filteren over componenten heen. 
 
-**Tristan:** Uploadformulier
+**Tristan:** Uploadformulier.
 
 ## 10 januari 2024
 
 * Wat heb je gister gedaan?
 
-**Stefan:**  
+**Stefan:**  De vergrootknop toegevoegd, en een sneltoets voor de vergrootknop toegevoegd. iconen aangepast voor action buttons, mail-to link werkt ook.
 
-**Demi:** 
+**Demi:** opzetten codebase, nieuwe manier van data ophalen.  
 
-**Tristan:** 
+**Tristan:** Data toegevoegd, uploaden van files werkt nu.
 
 * Wat ga je de komende dagen/vandaag doen?
 
 
-**Stefan:**  
+**Stefan:**  Nette readme schrijven, overige taken afronden. Sneltoets overzicht maken voor de gebruiker. 
 
-**Demi:** 
+**Demi:** Demi gaat nu verder met 
 
-**Tristan:** 
+**Tristan:** Tristan is nu bezig met tekst en de bestanden in combinatie aan het uploaden. Login wordt misschien verwijderd.
 
 * Welke obstakels zijn er bij je huidige taken?
 
-**Stefan:** 
+**Stefan:** onderzoeken welke sneltoetsen browser standaard zijn.  Bug met de margin op de header verwijderd.
 
-**Demi:**  
+**Demi:** Niet te lang blijven hangen op hetzelfde probleem.
 
-**Tristan:** 
+**Tristan:** Er zit een bug in de tags, wanneer de tags te lang zijn komen ze buiten de werkvorm te staan. Dit zou een bug kunnen zijn.
+
+Doelen:
+Vrijdag testen met de eerstejaars.
 

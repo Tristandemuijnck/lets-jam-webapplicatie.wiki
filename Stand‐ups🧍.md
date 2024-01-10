@@ -24,6 +24,11 @@ DoD overzicht maken. Project opzetten, code base inrichten en aanvullen. Project
 
 ## 10 januari 2024
 
+Wegens gedoe met het ov wat de stand up vandaag online.
+
+<img width="800" alt="Scherm_afbeelding 2024-01-10 om 14 39 19" src="https://github.com/Tristandemuijnck/lets-jam-webapplicatie/assets/112861166/1ecfe36f-98ab-4ce0-9b67-244b666b7344">
+
+
 * Wat heb je gister gedaan?
 
 **Stefan:**  De vergrootknop toegevoegd, en een sneltoets voor de vergrootknop toegevoegd. iconen aangepast voor action buttons, mail-to link werkt ook.

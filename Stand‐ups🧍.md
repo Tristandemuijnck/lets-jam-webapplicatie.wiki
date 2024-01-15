@@ -57,3 +57,29 @@ Wegens gedoe met het ov wat de stand up vandaag online.
 Doelen:
 Vrijdag testen met de eerstejaars.
 
+## 15 januari 2024
+
+* Wat heb je gister gedaan?
+
+**Stefan:**  afgelopen vrijdag getest. Menu is toegankelijk en hover werkt. Vergrootknop is ook gebouwd en getest. Desktop zitten nog een paar bugs door de vergrootknop.
+
+**Demi:** Afgelopen vrijdag component getest, aantal toegankelijkheids bugs eruit gehaald. En selectie voor tags toegevoegd.
+
+**Tristan:** Component uitgevoerd op het uploadformulier. Error handeling gaat niet helemaal goed. Afbakenen van imput fields is ook aan gewerkt.
+
+* Wat ga je de komende dagen/vandaag doen?
+
+
+**Stefan:**  Begonnen met de detailpagina. De schetsen zijn vandaag gemaakt.
+
+**Demi:** Verder met het filter. Woensdag filter af.  
+
+**Tristan:** Verder met het afhandelen van de errors. Voor woensdag af. Login eruit slopen. 
+
+* Welke obstakels zijn er bij je huidige taken?
+
+**Stefan:** Geen code obstakels voor nu.
+
+**Demi:** tip: pobeer het visueel uit te tekenen. Naamgeving is een obstakel.
+
+**Tristan:** File sizes bij het uploaden. Er moet een restrictie op bestandgrootte komen.

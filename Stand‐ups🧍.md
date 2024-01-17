@@ -88,25 +88,25 @@ Vrijdag testen met de eerstejaars.
 
 * Wat heb je gister gedaan?
 
-**Stefan:**  
+**Stefan:**  Detailpagina layout is af en responsive. 
 
-**Demi:** 
+**Demi:** Filter proberen te maken. Verder gegaan met console loggen. Code iets cleaner.
 
-**Tristan:** 
+**Tristan:** Login verwijderd. Optie toegevoegd waarmee de gebruiker tags kan toevoegen. Check voor null values toegevoegd met fallback tags. Studiejaar inputfield is verwijderd. Video inputfield, je kan nu alleen video's uploaden.  
 
 * Wat ga je de komende dagen/vandaag doen?
 
 
-**Stefan:**
+**Stefan:** PR voor detailpagina maken. Stefan gaat nu Intro section bouwen.
 
-**Demi:**  
+**Demi:**  Ik ga hulp vragen. Eventueel in Discord het probleem neer zetten.
 
-**Tristan:** 
+**Tristan:** styling van de tags input field. max bestand grootte van de bestanden die meegeleverd worden. Er moet hierop een limiet komen. Demi helpen met filter.
 
 * Welke obstakels zijn er bij je huidige taken?
 
-**Stefan:** 
+**Stefan:** Juiste opmaak vinden voor de PR.
 
-**Demi:** 
+**Demi:** Filter. Hulp vinden. 
 
-**Tristan:** 
+**Tristan:** Documentatie van de styling van de inputfield kan lastig zijn.

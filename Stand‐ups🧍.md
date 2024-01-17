@@ -83,3 +83,30 @@ Vrijdag testen met de eerstejaars.
 **Demi:** tip: pobeer het visueel uit te tekenen. Naamgeving is een obstakel.
 
 **Tristan:** File sizes bij het uploaden. Er moet een restrictie op bestandgrootte komen.
+
+## 17 januari 2024
+
+* Wat heb je gister gedaan?
+
+**Stefan:**  
+
+**Demi:** 
+
+**Tristan:** 
+
+* Wat ga je de komende dagen/vandaag doen?
+
+
+**Stefan:**
+
+**Demi:**  
+
+**Tristan:** 
+
+* Welke obstakels zijn er bij je huidige taken?
+
+**Stefan:** 
+
+**Demi:** 
+
+**Tristan:** 

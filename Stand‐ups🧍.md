@@ -110,3 +110,56 @@ Vrijdag testen met de eerstejaars.
 **Demi:** Filter. Hulp vinden. 
 
 **Tristan:** Documentatie van de styling van de inputfield kan lastig zijn.
+
+## 18 januari 2024
+
+* Wat heb je gister gedaan?
+
+**Stefan:** PR voor intro opgestuurd en deze is er succesvol doorheen gekomen.   
+
+**Demi:** Laatste poging gedaan tot het maken van de filterfunctie.
+
+**Tristan:** Filter functie gefixt. 
+
+* Wat ga je de komende dagen/vandaag doen?
+
+**Stefan:** Stefan is bezig met de intro section. Eventueel Irene nog even vragen of ze een afbeeldingen erbij wilt hebben ter esthetiek.
+
+**Demi:** Demi gaat vandaag de code van het filtercomponent opruimen. Zoekfunctie repareren. Active state met een achtergrond kleur aan de tags toegevoegen. En een PR voor het filtercomponent aanmaken.
+
+**Tristan:** Checkpoints schrijven, Proberen te vinden waar een bug met toevoegen van tags aan werkvorm is. Tags altijd zichtbaar maken op werkvormcards en begin maken aan toelichting van inputfields.
+
+* Welke obstakels zijn er bij je huidige taken?
+
+**Stefan:** Op het moment geen obstakels. 
+
+**Demi:** Voor nu geen obstakels.
+
+**Tristan:** Ik weet niet waar de bug van de tags toevoegen is. Soms werkt het en soms niet. Verder moet ik waarschijnlijk de inputfield atoms aanpassen om een toelichting bij elk inputfield te plaatsen. Dit kost tijd die we op dit moment niet echt hebben i.v.m. checkpoints schrijven.
+
+## 19 januari 2024
+
+* Wat heb je gister gedaan?
+
+**Stefan:**  Stefan heeft gister een geanimeerde afbeelding gemaakt voor bij de intro sectie.  
+
+**Demi:** PR aangemaakt, deze is erdoorheen gekomen. Zoekbalk weer gemaakt, row reverse verwijderd voor toegankelijkheid. Achtergrond kleur aan de actieve tag toegevoegd.
+
+**Tristan:** Styling van inputfield, tags zijn nu altijd zichtbaar.
+
+* Wat ga je de komende dagen/vandaag doen?
+
+
+**Stefan:** Verder met het refactoren en dry maken van de code.
+
+**Demi:** Verder met het refactoren van de code. Daarnaast de zoekfunctie en filter testen op toegankelijkheid en performance. Tags met de zoekbalk uitlijnen.
+
+**Tristan:** Nu verder met het fixen van de tag bug zodat de gebruiker deze weer kan toevoegen. 
+
+* Welke obstakels zijn er bij je huidige taken?
+
+**Stefan:** Voor nu geen obstakels
+
+**Demi:** Voor nu geen obstakels
+
+**Tristan:** Code moet misschien herschreven worden wanneer alle tags eruit worden gehaald en er opnieuw in worden gezet. Dit betekent dat de website waarschijnlijk stuk gaat.

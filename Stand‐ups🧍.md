@@ -86,6 +86,9 @@ Vrijdag testen met de eerstejaars.
 
 ## 17 januari 2024
 
+<img height="500" alt="stand up" src="https://github.com/Tristandemuijnck/lets-jam-webapplicatie/assets/112861166/b8205e2d-192c-4998-a5fe-d28c3181af1e">
+
+
 * Wat heb je gister gedaan?
 
 **Stefan:**  Detailpagina layout is af en responsive. 

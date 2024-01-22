@@ -169,9 +169,14 @@ Vrijdag testen met de eerstejaars.
 
 ## 22 januari 2024
 
-* Wat heb je gister/vanochtend gedaan?
+### Kampvuur sessie
 
 Naast de gebruikelijke stand up hebben we vandaag een kampvuursessie gehouden. Wat hieruit kwam in het kort; iedereen is het erover eens dat de samenwerking goed is verlopen en dat iedereen op de hoogte was van zijn eigen taak en de taken van anderen. We hebben veel gehad aan de structuur van het planningsboard.
+
+<img width="477" alt="Scherm_afbeelding 2024-01-22 om 15 38 34" src="https://github.com/Tristandemuijnck/lets-jam-webapplicatie/assets/112861166/2fdc5db4-b414-44a3-bbe6-ee3ea29f275e">
+
+
+* Wat heb je gister/vanochtend gedaan?
 
 **Stefan:**    
 

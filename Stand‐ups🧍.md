@@ -166,3 +166,33 @@ Vrijdag testen met de eerstejaars.
 **Demi:** Voor nu geen obstakels
 
 **Tristan:** Code moet misschien herschreven worden wanneer alle tags eruit worden gehaald en er opnieuw in worden gezet. Dit betekent dat de website waarschijnlijk stuk gaat.
+
+## 22 januari 2024
+
+* Wat heb je gister/vanochtend gedaan?
+
+Naast de gebruikelijke stand up hebben we vandaag een kampvuursessie gehouden. Wat hieruit kwam in het kort; iedereen is het erover eens dat de samenwerking goed is verlopen en dat iedereen op de hoogte was van zijn eigen taak en de taken van anderen. We hebben veel gehad aan de structuur van het planningsboard.
+
+**Stefan:**    
+
+**Demi:** PR van stefan gemerged, meer styling aan de tags gegeven.
+
+**Tristan:** 
+
+* Wat ga je de komende dagen/vandaag doen?
+
+
+**Stefan:** 
+
+**Demi:** 
+
+**Tristan:**  
+
+* Welke obstakels zijn er bij je huidige taken?
+
+**Stefan:** 
+
+**Demi:** 
+
+**Tristan:** 
+
